@@ -1,0 +1,5 @@
+# Arquivos de segredos/configurações
+secrets.toml
+segredos.toml
+*.json
+.streamlit/
