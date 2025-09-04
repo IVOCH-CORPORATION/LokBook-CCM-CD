@@ -1,5 +1,6 @@
-# Arquivos de segredos/configurações
+# Nunca versionar segredos
 secrets.toml
-segredos.toml
 *.json
+
+# Pasta local do Streamlit
 .streamlit/
